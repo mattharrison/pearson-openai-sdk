@@ -1,0 +1,16 @@
+[project]
+name = "openai-sdk"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "dotenv>=0.9.9",
+    "jupyter>=1.1.1",
+    "openai>=2.6.1",
+    "pydantic>=2.12.3",
+    "tenacity>=9.1.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipytest>=0.14.2",
+]
